@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>superman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="flash"></div>
+    <div id="charge-tint"></div>
+    <div id="hud" class="hidden">
+        <div id="dial" class="hidden">
+            <canvas id="dial-canvas" width="360" height="360"></canvas>
+            <div id="mode"></div>
+        </div>
+        <div id="hp" class="hidden">
+            <div class="labels"><span>SUPER HP</span><span id="hp-value"></span></div>
+            <div class="bar"><div id="hp-fill"></div></div>
+        </div>
+        <div id="charge" class="hidden"><div id="charge-fill"></div></div>
+        <img id="laser-name" class="hidden" alt="">
+        <div id="freelook" class="hidden">Freelook: ON</div>
+    </div>
+    <img id="crosshair" class="hidden" src="img/hair_blue.png" alt="">
+    <script src="app.js"></script>
+</body>
+</html>

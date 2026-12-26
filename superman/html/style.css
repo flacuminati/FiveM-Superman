@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: transparent;
+    font-family: "Segoe UI", Arial, sans-serif;
+    user-select: none;
+    pointer-events: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#flash, #charge-tint {
+    position: fixed;
+    inset: 0;
+    opacity: 0;
+}
+
+#charge-tint {
+    background: rgb(255, 160, 40);
+    transition: opacity 0.1s linear;
+}
+
+#dial {
+    position: fixed;
+    right: 2vw;
+    bottom: 3vh;
+    width: 19vh;
+    height: 19vh;
+}
+
+#dial-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+#mode {
+    position: absolute;
+    width: 100%;
+    bottom: -2.2vh;
+    text-align: center;
+    color: #f5cd64;
+    font-size: 1.4vh;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px #000;
+}
+
+#hp {
+    position: fixed;
+    left: 50%;
+    bottom: 2vh;
+    width: 30vh;
+    transform: translateX(-50%);
+}
+
+#hp .labels {
+    display: flex;
+    justify-content: space-between;
+    color: #fff0c4;
+    font-size: 1.4vh;
+    text-shadow: 0 1px 2px #000;
+}
+
+.bar {
+    height: 1vh;
+    border: 1px solid rgba(142, 155, 184, 0.75);
+    border-radius: 0.5vh;
+    background: rgba(11, 19, 34, 0.82);
+    overflow: hidden;
+}
+
+#hp-fill {
+    height: 100%;
+    width: 100%;
+    background: #d22b2b;
+    transition: width 0.15s linear;
+}
+
+#charge {
+    position: fixed;
+    left: 50%;
+    top: 58%;
+    width: 20vh;
+    height: 0.5vh;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#charge-fill {
+    height: 100%;
+    width: 0;
+    background: #ffa020;
+    transition: width 0.1s linear;
+}
+
+#laser-name {
+    position: fixed;
+    left: 50%;
+    bottom: 7vh;
+    height: 7vh;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+#freelook {
+    position: fixed;
+    left: 50%;
+    bottom: 15vh;
+    transform: translateX(-50%);
+    color: #f5cd64;
+    font-size: 2vh;
+    text-shadow: 1px 2px 2px #000;
+}
+
+#crosshair {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    width: 2.4vh;
+    height: 2.4vh;
+    transform: translate(-50%, -50%);
+    opacity: 0.6;
+}
+
+#crosshair.active {
+    opacity: 1;
+}
